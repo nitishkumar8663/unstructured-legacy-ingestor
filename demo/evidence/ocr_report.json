@@ -1,0 +1,35 @@
+{
+  "model": "muse-glimmer:30b-q4_K_M-dflash",
+  "pages": [
+    {
+      "image": "invoice_scan.png",
+      "word_accuracy": 1.0,
+      "fields_matched": [
+        "INV-2021-0847",
+        "2021-11-18",
+        "480.00",
+        "420.00",
+        "347.50",
+        "1247.50"
+      ],
+      "fields_missing": [],
+      "seconds": 19.3
+    },
+    {
+      "image": "statement_scan.png",
+      "word_accuracy": 1.0,
+      "fields_matched": [
+        "40015287",
+        "2021-11-30",
+        "1000.00",
+        "1247.50",
+        "PAY-9917",
+        "247.50"
+      ],
+      "fields_missing": [],
+      "seconds": 5.4
+    }
+  ],
+  "mean_word_accuracy": 1.0,
+  "all_fields_matched": true
+}

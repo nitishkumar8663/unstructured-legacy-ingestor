@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "csv_source": 12,
+    "csv_target": 10,
+    "csv_rejected": 2,
+    "cobol_source": 8,
+    "cobol_target": 8,
+    "db2_source": 5,
+    "db2_target": 5,
+    "pdf_lines_source": 3,
+    "pdf_lines_target": 3
+  },
+  "mismatches": [
+    {
+      "source": "csv",
+      "key": "row 12",
+      "detail": "could not convert string to float: 'not-a-number'"
+    },
+    {
+      "source": "csv",
+      "key": "row 13",
+      "detail": "duplicate customer_id CUS-004"
+    },
+    {
+      "source": "cobol-vs-csv",
+      "key": "CUS-004",
+      "detail": "balance differs: CSV 412.00 vs COBOL 421.00"
+    }
+  ],
+  "mismatch_count": 3,
+  "balanced": true,
+  "trailer_count_matches": true,
+  "scanned_pdf_routed_to_ocr": true,
+  "ocr_invoice_matches_text_pdf": true,
+  "chunks": 24
+}

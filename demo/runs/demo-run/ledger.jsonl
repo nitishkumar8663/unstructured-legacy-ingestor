@@ -1,0 +1,17 @@
+{"event": "run_started", "run_id": "demo-run", "seq": 1, "ts": "2026-12-07T22:30:13+00:00", "workflow": "legacy-ingest"}
+{"event": "step_started", "resumed_after_crash": false, "seq": 2, "step": "ingest_csv", "ts": "2026-12-07T22:30:13+00:00"}
+{"attempt": 1, "event": "step_succeeded", "seq": 3, "step": "ingest_csv", "ts": "2026-12-07T22:30:13+00:00"}
+{"event": "step_started", "resumed_after_crash": false, "seq": 4, "step": "ingest_mainframe", "ts": "2026-12-07T22:30:13+00:00"}
+{"attempt": 1, "event": "step_succeeded", "seq": 5, "step": "ingest_mainframe", "ts": "2026-12-07T22:30:13+00:00"}
+{"event": "step_started", "resumed_after_crash": false, "seq": 6, "step": "parse_pdf", "ts": "2026-12-07T22:30:13+00:00"}
+{"attempt": 1, "event": "step_succeeded", "seq": 7, "step": "parse_pdf", "ts": "2026-12-07T22:30:13+00:00"}
+{"event": "step_started", "resumed_after_crash": false, "seq": 8, "step": "ocr_scan", "ts": "2026-12-07T22:30:13+00:00"}
+{"attempt": 1, "event": "step_succeeded", "seq": 9, "step": "ocr_scan", "ts": "2026-12-07T22:30:32+00:00"}
+{"event": "step_started", "resumed_after_crash": false, "seq": 10, "step": "transform", "ts": "2026-12-07T22:30:32+00:00"}
+{"attempt": 1, "delay_s": 0.5, "error": "RuntimeError: forced failure: transform step, attempt 1", "event": "step_retry", "seq": 11, "step": "transform", "ts": "2026-12-07T22:30:32+00:00"}
+{"attempt": 2, "event": "step_succeeded", "seq": 12, "step": "transform", "ts": "2026-12-07T22:30:33+00:00"}
+{"event": "step_started", "resumed_after_crash": false, "seq": 13, "step": "vector_store", "ts": "2026-12-07T22:30:33+00:00"}
+{"attempt": 1, "event": "step_succeeded", "seq": 14, "step": "vector_store", "ts": "2026-12-07T22:30:33+00:00"}
+{"event": "step_started", "resumed_after_crash": false, "seq": 15, "step": "reconcile", "ts": "2026-12-07T22:30:33+00:00"}
+{"attempt": 1, "event": "step_succeeded", "seq": 16, "step": "reconcile", "ts": "2026-12-07T22:30:33+00:00"}
+{"event": "run_completed", "run_id": "demo-run", "seq": 17, "ts": "2026-12-07T22:30:33+00:00"}

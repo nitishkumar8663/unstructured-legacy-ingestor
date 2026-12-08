@@ -1,0 +1,9 @@
+INVOICE INV-2021-0847
+Date: 2021-11-18
+Customer: CUS-002 Bob Carter
+
+Widget A  Qty 4  Unit 120.00  Amount 480.00
+Widget B  Qty 2  Unit 210.00  Amount 420.00
+Service fee  Qty 1  Unit 347.50  Amount 347.50
+
+Total: 1247.50

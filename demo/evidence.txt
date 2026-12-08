@@ -1,0 +1,19 @@
+Unstructured Legacy Ingestor demo evidence
+DAG status: completed
+DAG steps: 7 completed
+Transform step: forced failure on attempt 1, succeeded on retry
+OCR model: muse-glimmer:30b-q4_K_M-dflash
+OCR mean word accuracy: 1.0000
+OCR invoice_scan.png: accuracy 1.0000, fields 6/6, 19.3s
+OCR statement_scan.png: accuracy 1.0000, fields 6/6, 5.4s
+OCR all key fields matched: True
+Reconciliation counts: {"csv_source": 12, "csv_target": 10, "csv_rejected": 2, "cobol_source": 8, "cobol_target": 8, "db2_source": 5, "db2_target": 5, "pdf_lines_source": 3, "pdf_lines_target": 3}
+Reconciliation mismatches: 3
+  - [csv] row 12: could not convert string to float: 'not-a-number'
+  - [csv] row 13: duplicate customer_id CUS-004
+  - [cobol-vs-csv] CUS-004: balance differs: CSV 412.00 vs COBOL 421.00
+Reconciliation balanced: True
+Trailer count matches: True
+Scanned PDF routed to OCR: True
+OCR invoice matches text PDF: True
+Vector store chunks: 24

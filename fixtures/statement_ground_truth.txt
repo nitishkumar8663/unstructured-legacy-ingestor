@@ -1,0 +1,7 @@
+BANK STATEMENT
+Account: 40015287
+Statement date: 2021-11-30
+Opening balance: 1000.00
+Closing balance: 1247.50
+Payment reference: PAY-9917
+Payment amount: 247.50

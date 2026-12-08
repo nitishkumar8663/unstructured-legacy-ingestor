@@ -1,0 +1,37 @@
+[
+  {
+    "customer_id": "CUS-001",
+    "name": "Alice Merchant",
+    "balance_gbp": 1250.0,
+    "status": "active",
+    "signup_date": "2021-03-15"
+  },
+  {
+    "customer_id": "CUS-003",
+    "name": "Carol Danvers",
+    "balance_gbp": 2300.75,
+    "status": "active",
+    "signup_date": "2021-05-20"
+  },
+  {
+    "customer_id": "CUS-005",
+    "name": "Eve Novak",
+    "balance_gbp": 0.0,
+    "status": "closed",
+    "signup_date": "2021-07-07"
+  },
+  {
+    "customer_id": "CUS-007",
+    "name": "Grace Liu",
+    "balance_gbp": 75.25,
+    "status": "active",
+    "signup_date": "2021-09-30"
+  },
+  {
+    "customer_id": "CUS-009",
+    "name": "Ivy Chen",
+    "balance_gbp": 3410.1,
+    "status": "overdue",
+    "signup_date": "2021-11-05"
+  }
+]

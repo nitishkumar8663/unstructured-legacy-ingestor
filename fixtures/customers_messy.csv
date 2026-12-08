@@ -1,0 +1,14 @@
+Cust ID,Customer Name ,EMAIL,signup DATE,Balance (GBP),STATUS,Balance (GBP)
+CUS-001,Alice Merchant,alice@example.com,2021-03-15,"GBP 1,250.00",active,"GBP 1,250.00"
+CUS-002,Bob Carter,bob@example.com,15/04/2021,845.50,Active,845.50
+CUS-003,Carol Danvers,carol@example.com,2021.05.20,"GBP 2,300.75",ACTIVE,"GBP 2,300.75"
+CUS-004,David Okafor,david@example.com,2021-06-01,412.00,overdue,412.00
+CUS-005,Eve Novak,eve@example.com,07/07/2021,0.00,closed,0.00
+CUS-006,Frank Doyle,frank@example.com,2021-08-12,"GBP 1,099.99",active,"GBP 1,099.99"
+CUS-007,Grace Liu,grace@example.com,2021-09-30,75.25,active,75.25
+CUS-008,Henry Marsh,henry@example.com,10/10/2021,640.00,active,640.00
+CUS-009,Ivy Chen,ivy@example.com,2021-11-05,"GBP 3,410.10",overdue,"GBP 3,410.10"
+CUS-010,Jack Reilly,jack@example.com,2021-12-01,920.00,active,920.00
+CUS-011,Kim Osei,kim@example.com,2021-12-03,not-a-number,active,not-a-number
+CUS-004,David Okafor,david@example.com,2021-06-01,412.00,overdue,412.00
+
